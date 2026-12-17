@@ -11,6 +11,7 @@ import java.util.Scanner;
  * @author Nicolas
  */
 public class Estudiante {
+    private final int MAYOR_EDAD = 18;
     private String nombre;
     private String apellidos;
     private String ciclo;
@@ -21,6 +22,10 @@ public class Estudiante {
         apellidos = "Merchán Kaburugamuwa";
         ciclo = "DAM";
         edad = 19;
+    }
+    
+    public boolean EsMayorDeEdad(){
+        return this.edad >= this.MAYOR_EDAD;
     }
     
     //--MÉTODOS GETTERS--
