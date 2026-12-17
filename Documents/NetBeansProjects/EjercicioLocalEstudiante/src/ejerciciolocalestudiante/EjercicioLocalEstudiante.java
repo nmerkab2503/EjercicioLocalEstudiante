@@ -21,6 +21,12 @@ public class EjercicioLocalEstudiante {
         System.out.println(e.getApellidos());
         System.out.println(e.getCiclo());
         System.out.println(e.getEdad());
+    
+        if (e.EsMayorDeEdad() == true){
+            System.out.println("Es mayor de edad");
+        } else {
+            System.out.println("No es mayor de edad");
+        }
     }
     
 }
