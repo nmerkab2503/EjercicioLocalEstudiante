@@ -15,6 +15,12 @@ public class EjercicioLocalEstudiante {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        Estudiante e = new Estudiante();
+        
+        System.out.println(e.getNombre());
+        System.out.println(e.getApellidos());
+        System.out.println(e.getCiclo());
+        System.out.println(e.getEdad());
     }
     
 }
